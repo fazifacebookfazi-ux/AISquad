@@ -14,6 +14,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/about", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/privacy", priority: 0.3, changeFrequency: "yearly" as const },
+    { path: "/tools", priority: 0.8, changeFrequency: "monthly" as const },
+    {
+      path: "/tools/website-analyzer",
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      path: "/tools/file-tools",
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      path: "/tools/invoice-generator",
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    },
   ];
 
   const caseStudies = projects.map((project) => ({
